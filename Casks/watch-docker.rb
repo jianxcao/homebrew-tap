@@ -3,7 +3,7 @@ cask "watch-docker" do
   name "watch-docker"
   desc "Watch Docker - Docker Container Management and Monitoring Tool"
   homepage "https://github.com/jianxcao/watch-docker"
-  version "0.2.1"
+  version "0.2.2"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "watch-docker" do
   on_macos do
     on_intel do
       url "https://github.com/jianxcao/watch-docker/releases/download/v#{version}/watch-docker_#{version}_darwin_x86_64.tar.gz"
-      sha256 "4e84d9e59ae2cdd46152d099baffef36bf5c319b667b1558c69981fffb342036"
+      sha256 "70b043bcb0239f9d73431b89504a5f4eef9526cd12359d3672c0837fd9329e54"
     end
     on_arm do
       url "https://github.com/jianxcao/watch-docker/releases/download/v#{version}/watch-docker_#{version}_darwin_arm64.tar.gz"
-      sha256 "44515c864f6899a7d29c034323e63e76f9358f96ac2de1b648ebf5c4cfd5ac5a"
+      sha256 "b259977928ba0d1c5ed4bd3940bb3d876976b79c7bc6fd9e4873cf0bb8b6e2c1"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/jianxcao/watch-docker/releases/download/v#{version}/watch-docker_#{version}_linux_x86_64.tar.gz"
-      sha256 "a67f4dc419234f83f86929169f6c719000d481631307b829d4f0b13a734a714b"
+      sha256 "df92ed362436e001334ed00b8b84e0990259e4f2a3c3528995c14b9add6e0c26"
     end
     on_arm do
       url "https://github.com/jianxcao/watch-docker/releases/download/v#{version}/watch-docker_#{version}_linux_arm64.tar.gz"
-      sha256 "4b2042ee82f2fcb3e40df857f7a0d0fbe4a0144c7fc185db1541a683336d254b"
+      sha256 "020c29f80ea3e04c2095637f84426b527de9c3ed80ad3e1214d01a7fe9170cb5"
     end
   end
 
